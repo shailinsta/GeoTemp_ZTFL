@@ -1,0 +1,12 @@
+{
+  "title": "GeoTemp-ZTFL: evaluation code and results for zero-trust federated intrusion detection",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Evaluation code, result tables and figures for GeoTemp-ZTFL, an aggregation method for federated learning that scores clients using temporal graph-curvature drift, neighbourhood persistence and update-direction drift.</p><p>The code compares GeoTemp-ZTFL with baseline aggregators on NF-ToN-IoT-v2, Edge-IIoTset, CICIoT2023 and WUSTL-IIoT-2021, with ablation, attack-type, cross-dataset calibration, sensitivity and overhead experiments.</p><p>In the included results, GeoTemp-ZTFL does not prevent the continuous backdoor attack on CICIoT2023, Edge-IIoTset or NF-ToN-IoT-v2. Datasets are not redistributed.</p>",
+  "creators": [
+    { "name": "REPLACE_FamilyName, GivenName", "affiliation": "REPLACE_Affiliation" }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": ["federated learning", "zero trust", "intrusion detection", "backdoor attack", "robust aggregation", "Ricci curvature", "Industrial IoT"]
+}

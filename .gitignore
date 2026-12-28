@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+processed_cache/
+results_smoke_not_for_publication/
+results_SYNTHETIC_not_for_publication/
+results/runs*.jsonl
+# datasets (not redistributed)
+*.parquet
+Custom-Dataset-EdgeIOT/
+cic iot 23/
+wustl_iiot_2021/

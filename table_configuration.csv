@@ -1,0 +1,34 @@
+parameter,value
+n_clients,20
+mal_fraction,0.2
+n_rounds,20
+local_epochs,1
+hidden,(128 64)
+lr,0.05
+momentum,0.9
+batch,256
+alpha,0.3
+k_nn,5
+metric,cosine
+window,3
+beta,0.7
+trust_floor,0.05
+trust_threshold,0.75
+deadzone,0.0
+cct_sign,-1
+lazy,0.1
+trigger_features,4
+trigger_value,3.0
+poison_frac,0.3
+onset_lo,4
+onset_hi,8
+attack,backdoor
+max_rows,200000
+fltrust_root,500
+np_sign,-1
+fusion,mean
+test seeds,[10 11 12 13 14 15 16 17 18 19]
+screening seeds,[0 1 2]
+GPU workers,4
+GPU,NVIDIA GB10
+physical GPUs,1

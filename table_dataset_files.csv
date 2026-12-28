@@ -1,0 +1,7 @@
+dataset,file,raw_rows,rows_after_dedup
+NF-ToN-IoT-v2,NF-ToN-IoT-V2.parquet,13135881,3277362
+Edge-IIoTset,ML-EdgeIIoT-dataset.csv,157800,-
+CICIoT2023,train.csv,5491971,-
+CICIoT2023,validation.csv,1176851,-
+CICIoT2023,test.csv,1176851,-
+WUSTL-IIoT-2021,wustl_iiot_2021.csv,1194464,-
